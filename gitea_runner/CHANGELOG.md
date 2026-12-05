@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.2.0
+
+* 📦 Update gitea/runner to 6.2.0 (was 6.1.0).
+
 ## 6.1.0
 
 * 📦 Update gitea/runner to 6.1.0 (was 6.0.1).
