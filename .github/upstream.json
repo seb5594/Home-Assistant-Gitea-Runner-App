@@ -1,4 +1,10 @@
 {
   "versionArgument": "GITEA_RUNNER_VERSION",
-  "majorUpdates": "approval"
+  "majorUpdates": "approval",
+  "releaseNotes": {
+    "provider": "gitea",
+    "baseUrl": "https://gitea.com",
+    "repository": "gitea/runner",
+    "tagPattern": "v{version}"
+  }
 }
