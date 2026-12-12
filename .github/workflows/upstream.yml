@@ -25,11 +25,12 @@ jobs:
         with:
           # Repository writes use the scoped workflow token; the PAT only reads the engine.
           token: ${{ github.token }}
+      # Reuse the shared engine instead of duplicating workflow code in every project.
       - uses: actions/checkout@v7
         with:
           repository: seb5594/hass-workflows
           ref: main
-          token: ${{ secrets.ORCHESTRATION_PAT }}
+          token: ${{ secrets.ORCHESTRATION_PAT || github.token }}
           path: .engine
           persist-credentials: false
       - uses: ./.engine/.actions/follow-upstream
@@ -45,11 +46,12 @@ jobs:
           ref: ${{ github.head_ref }}
           fetch-depth: 0
           token: ${{ github.token }}
+      # Reuse the shared engine instead of duplicating workflow code in every project.
       - uses: actions/checkout@v7
         with:
           repository: seb5594/hass-workflows
           ref: main
-          token: ${{ secrets.ORCHESTRATION_PAT }}
+          token: ${{ secrets.ORCHESTRATION_PAT || github.token }}
           path: .engine
           persist-credentials: false
       - uses: ./.engine/.actions/bump-upstream
