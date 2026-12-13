@@ -125,8 +125,7 @@
       ],
       "dependencyDashboardApproval": true,
       "automerge": false,
-      "groupName": null,
-      "separateMajorMinor": true
+      "groupName": null
     }
   ],
   "customManagers": [
